@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teardown"
+  short_description: "Build interactive 3D cutaways of real machines"
+  default_prompt: "Use $teardown to build an interactive four-stroke engine and show how the valves and pistons move together."
